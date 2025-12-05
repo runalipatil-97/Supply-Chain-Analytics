@@ -2,55 +2,55 @@
 
 Supply Chain Performance Dashboard – Power BI
 
-**2️⃣ Short Overview **
+**2️⃣ Short Overview**
 
 This Power BI dashboard analyzes key supply-chain metrics like OT%, IF%, OTIF%, LFR%, and VFR across multiple cities. It highlights delivery delays, fulfillment issues, and store-level performance gaps.
 
 **3️⃣ Key Features of the Dashboard**
 
-City-wise OT%, IF%, and OTIF performance tracking
+-City-wise OT%, IF%, and OTIF performance tracking
 
-Trend analysis with metric selector (OT/IF/OTIF)
+-Trend analysis with metric selector (OT/IF/OTIF)
 
-Store-level heatmap identifying performance gaps
+-Store-level heatmap identifying performance gaps
 
-Customer-level OTIF analysis
+-Customer-level OTIF analysis
 
-LFR vs VFR interpretation for line vs volume fulfillment
+-LFR vs VFR interpretation for line vs volume fulfillment
 
-Interactive slicers for deep dive
+-Interactive slicers for deep dive
 
 **4️⃣ Tools & Skills Used**
 
-Power BI
+-Power BI
 
-DAX calculations
+-DAX calculations
 
-Data modeling
+-Data modeling
 
-Business insights & recommendation building
+-Business insights & recommendation building
 
 **5️⃣ What This Dashboard Solves**
 
-Identifies cities/stores failing to meet OT/IF targets
+-Identifies cities/stores failing to meet OT/IF targets
 
-Highlights inventory gaps through low LFR
+-Highlights inventory gaps through low LFR
 
-Shows customer-wise delivery issues
+-Shows customer-wise delivery issues
 
-Helps management track operations efficiency
+-Helps management track operations efficiency
 
-Supports performance improvement decisions
+-Supports performance improvement decisions
 
 
 **6️⃣ Project Files Included**
 
-PPT Presentation (problem statement + Task)
+-PPT Presentation (problem statement + Task)
 
-PDF Report (insights + recommendations)
+-PDF Report (insights + recommendations)
 
-Video Walkthrough
+-Video Walkthrough
 
-NovyPro interactive dashboard link
+-NovyPro interactive dashboard link
 
 (PBIX file not included. Interactive version available on NovyPro.)
