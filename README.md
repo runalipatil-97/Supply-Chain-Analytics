@@ -49,8 +49,6 @@ This Power BI dashboard analyzes key supply-chain metrics like OT%, IF%, OTIF%, 
 
 -PDF Report (insights + recommendations)
 
--Video Walkthrough
-
 -NovyPro interactive dashboard link
 
 (PBIX file not included. Interactive version available on NovyPro.)
